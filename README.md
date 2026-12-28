@@ -4,7 +4,7 @@ A full-stack React + Vite and Node.js/Express blogging application. Create, read
 
 ## Live demo
 
-Deployment instructions are below. A live link will be added after deployment.
+[Launch the interactive Blog CMS](https://blog-cms-psi-one.vercel.app)
 
 Try creating, viewing, editing, and deleting posts directly in your browser. Use sample content only; each browser has its own demo workspace.
 
